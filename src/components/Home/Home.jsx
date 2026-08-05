@@ -11,7 +11,7 @@ const logos = [
 export default function Home() {
   return (
     <section className="relative w-full h-screen flex flex-col items-center justify-center text-white overflow-hidden bg-gradient-to-br from-black via-gray-900 to-black pt-28"> 
-      {/* Floating Tech Logos Background */}
+    
       <div className="absolute inset-0 pointer-events-none">
         {logos.map((logo, i) => (
           <motion.img
